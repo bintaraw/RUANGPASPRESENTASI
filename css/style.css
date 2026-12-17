@@ -1122,3 +1122,42 @@ body {
     background: #25D366 !important;
     color: #fff !important;
 }
+
+
+/* Added for RuangPas logo image */
+.logo-mark-img {
+    background: #ffffff;
+    overflow: hidden;
+    padding: 2px;
+}
+.logo-mark-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    border-radius: 6px;
+}
+.hero-logo-img {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    border-radius: 14px;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+}
+.big-rp-mark-img {
+    width: 180px;
+    height: auto;
+    background: #ffffff;
+    padding: 10px 14px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+}
+.big-rp-mark-img img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
