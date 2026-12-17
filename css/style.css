@@ -1161,3 +1161,58 @@ body {
     object-fit: contain;
     display: block;
 }
+
+
+/* Added for Website QR Code on Closing Slide */
+.qr-website-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 22px;
+    padding: 12px 18px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--border-glass);
+    border-radius: 14px;
+}
+.qr-website-img {
+    width: 96px;
+    height: 96px;
+    background: #ffffff;
+    padding: 6px;
+    border-radius: 10px;
+    display: block;
+    object-fit: contain;
+}
+.qr-website-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.qr-label {
+    font-family: var(--font-display);
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    color: var(--green);
+}
+.qr-website-info a {
+    color: var(--text-main);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.qr-website-info a:hover {
+    color: var(--blue-light);
+    text-decoration: underline;
+}
+
+
+/* Added for side-by-side Website & APK QR Codes on Closing Slide */
+.qr-codes-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 22px;
+}
+.qr-codes-row .qr-website-box {
+    margin-top: 0;
+}
